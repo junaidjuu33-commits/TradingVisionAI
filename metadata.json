@@ -1,0 +1,6 @@
+{
+  "name": "Trading Vision AI",
+  "description": "Professional mobile-first AI trading chart analyzer and technical markup assistant with fake breakout detection, market structure analysis, and multi-model consensus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
