@@ -1,0 +1,5 @@
+#!/bin/sh
+APP_HOME=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if command -v gradle >/dev/null 2>&1; then exec gradle -p "$APP_HOME" "$@"; fi
+echo "Gradle is not installed. Open the android folder in Android Studio and let it configure Gradle 8.2." >&2
+exit 1
